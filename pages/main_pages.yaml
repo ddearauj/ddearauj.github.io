@@ -26,6 +26,18 @@ pages:
 
 posts:
 
+  saldao_2026:
+    path: saldao_2026.html
+    page_title: "Saldão de 2026"
+    post_title: "Saldão de 2026"
+    category: "Diario"
+    date: "18 de Dezembro de 2026"
+    post_text: "
+      <p>
+      Um filho completando 2 anos. Pais lidando com os terrible twos. Pra quem já viveu: isso passa? Gravidez. Trabalho, muito trabalho. Até que parto. Puerpério. Licença maternidade. Aprendendo a ser mãe de dois. Descobrir que audiobook não é pra mim. Lendo 1 livro a cada 5 meses. Musculação com eletroestimulação: a aula só dura 20 minutos. Colesterol alto. Fraldas. Esterilizar mamadeiras. Yayoi Kusama no Stedelijk Museum. Arco íris em Amsterdam. Outono no Japão e café no Blue Bottle. Gastando muito dinheiro em streamings que não vejo. Saudades cinemas. Um pouco de saudades de jantares. Casa nova. Endividados por 30 anos. Café moido na hora pelo marido. Aprendi a fazer filé au poivre. Unhas sem esmalte. Assinamos Piauí, não temos tempo para ler. Encontramos amigos que moram em outros continentes. Um dia e meio sem filho e saiu esse mini post. No momento fazendo resoluções de ano novo. Tudo vai dar certo. Beijos e obrigada por ler.
+      </p>
+      "
+
   playlist_parto_zeca:
     path: zeca_playlist.html
     page_title: "Zeca nasceu"
@@ -53,7 +65,7 @@ posts:
       </p>
 
 
-      <iframe data-testid=\"embed-iframe\" style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/playlist/4fWJCL1QfzUdlnl5dTnNEa?utm_source=generator&si=1c0df77ee74b48cb\" width=\"100%\" height=\"352\" frameBorder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>
+      <iframe style=\"border-radius:12px\" src=\"https://open.spotify.com/embed/playlist/4fWJCL1QfzUdlnl5dTnNEa?utm_source=generator\" width=\"100%\" height=\"352\" frameBorder=\"0\" allowfullscreen=\"\" allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>
 
       <div id=\"presentation-highlights\">
         <img src=\"/images/zeca_parto/foto_benes_zeca.jpeg\">
